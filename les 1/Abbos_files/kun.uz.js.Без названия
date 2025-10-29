@@ -1,0 +1,393 @@
+const sportWords = [
+  "Реклама ҳуқуқи асосида",
+  "Reklama huquqi asosida",
+  "Reklama",
+  "Реклама",
+];
+
+const containerDesktop = document.querySelector(
+  ".news-inner__content-page > p"
+);
+const containerMobile = document.querySelector(".container:last-child > p");
+// @media screen and (min-width: 600px){
+//   .youtube-iframe > .media-wrapper {
+//     position: absolute;
+//     top: 0;
+//     left: 0;
+//     right: 0;
+//   }
+
+//   .mejs__container {
+//     width: 100% !important;
+//   }
+// }
+
+(() => {
+  const customInPageStyle = `
+  <style>
+      #inpage-container{
+        min-width: 300px !important;
+        max-height: 500px !important;
+        position: relative !important;
+      }
+
+      #a1 > div > div > div > div > div > div {
+        height: 93vh !important;
+        transform: translateY(0%) !important;
+      }
+
+      @media screen and (max-width: 1280px) {
+        .iframe > .media-wrapper, .youtube-iframe > .media-wrapper{
+          position: absolute !important;
+          left: 0 !important;
+          top: 0 !important;
+          width: 100% !important;
+          height: 100% !important;
+        }
+
+        .mejs__container {
+          width: 100% !important;
+        }
+
+        .mejs__mediaelement > mediaelementwrapper > video {
+          width: 100% !important;
+        }
+
+        .mejs__overlay {
+          position: relative !important;
+          width: 100% !important;
+        }
+
+        .mejs__ads-cta-message {
+          margin: 0 !important
+        }
+
+        .mejs__container .mejs__ads-caramel-block a.caramel_copy {
+          width: 25px !important
+        }
+
+        .mejs__container .mejs__ads-caramel-block a.caramel_copy:hover {
+          width: 140px !important;
+        }
+
+      }
+
+      .richbox span{
+        align-items: inherit !important;
+      }
+
+    </style>
+  `;
+
+  if (
+    window.location.href ==
+    "https://kun.uz/ru/news/2024/04/22/tashkentskiye-parki-abdully-kadyri-i-dustlik-budut-rekonstruirovany-kak-oni-izmenyatsya"
+  ) {
+    document.body.insertAdjacentHTML("beforeend", customInPageStyle);
+  }
+})();
+
+function addNativeAdStyle(tag, csText) {
+  styleForNativeAd = document.createElement("style");
+  head = document.head || document.getElementsByTagName("head")[0];
+  style = document.createElement("style");
+  head.appendChild(style);
+  var styleForNativeAd = `${tag}{${csText}}`;
+  // ".nativeAdStyle {display:flex; justify-content:center; margin-bottom: 10px;}";
+  style.type = "text/css";
+  if (style.styleSheet) {
+    style.styleSheet.cssText = styleForNativeAd;
+  } else {
+    style.appendChild(document.createTextNode(styleForNativeAd));
+  }
+}
+
+if (containerDesktop) {
+  stopWordsDesktop = containerDesktop.innerHTML;
+
+  var checkSportWords = false;
+  for (i = 0; i < sportWords.length; i++) {
+    if (stopWordsDesktop.search(sportWords[i]) > -1) {
+      console.log("Native Network");
+      checkSportWords = true;
+      break;
+    } else if (stopWordsDesktop.search(sportWords[i]) == -1) {
+      checkSportWords = false;
+    }
+  }
+
+  if (checkSportWords == false) {
+    function addNativeAdStyle2(tag, csText) {
+      var styleForNativeAd = `${tag}{${csText}}`;
+      styleForNativeAd = document.createElement("style");
+      head = document.head || document.getElementsByTagName("head")[0];
+      style = document.createElement("style");
+      head.appendChild(style);
+      style.type = "text/css";
+      if (style.styleSheet) {
+        style.styleSheet.cssText = styleForNativeAd;
+      } else {
+        style.appendChild(document.createTextNode(styleForNativeAd));
+      }
+    }
+
+    const contentNew = document.querySelectorAll(
+      ".news-inner__content-page > p"
+    );
+
+    let rand = Math.round(Math.random() * 100);
+
+    if (rand >= 0 && rand <= 50) {
+      if (contentNew.length > 1) {
+        const native_video = document.createElement("div");
+        native_video.id = "native_video";
+
+        contentNew[1].parentNode.insertBefore(
+          native_video,
+          contentNew[1].nextSibling
+        );
+
+        window.yaContextCb.push(() => {
+          Ya.adfoxCode.create({
+            ownerId: 389950,
+            containerId: "native_video",
+            params: {
+              p1: "csrmq",
+              p2: "hixy",
+              puid1: "",
+              puid2: "",
+            },
+            onRender: () => {
+              addNativeAdStyle2(
+                "native_video",
+                "display: flex; justify-content: center;"
+              );
+
+              addNativeAdStyle(
+                "#native_video:has(style) #logo_options",
+                "top: 0 !important;"
+              );
+            },
+          });
+        });
+      }
+    } else {
+      if (contentNew.length > 1) {
+        const native_1 = document.createElement("div");
+        native_1.id = "native_network_ad_1";
+        nativeAdVariable = native_1;
+        contentNew[1].parentNode.insertBefore(
+          native_1,
+          contentNew[1].nextSibling
+        );
+
+        window.yaContextCb.push(() => {
+          Ya.adfoxCode.create({
+            ownerId: 389950,
+            containerId: "native_network_ad_1",
+            params: {
+              p1: "csrmo",
+              p2: "hixz",
+              puid1: "",
+              puid2: "",
+            },
+            onRender: () => {
+              addNativeAdStyle(
+                "#native_network_ad_1 > .nnl-video > .nnl-video__top-advertising > img, #native_network_ad_1 > .nnl-video > .nnl-video__reload > img",
+                "object-fit: contain !important"
+              );
+            },
+          });
+        });
+      }
+    }
+  }
+}
+
+const contentNew = document.querySelectorAll(
+  ".richbox > .container:last-child > p"
+);
+
+const initNativeScrollForEurope = () => {
+  contentNew[1].insertAdjacentHTML(
+    "afterend",
+    `<div id="native_network_scroll"></div>`
+  );
+
+  window.yaContextCb.push(() => {
+    Ya.adfoxCode.create({
+      ownerId: 389950,
+      containerId: "native_network_scroll",
+      params: {
+        p1: "debre",
+        p2: "hiya",
+      },
+    });
+  });
+};
+
+// mobile start
+if (containerMobile) {
+  stopWordsMobile = containerMobile.innerHTML;
+
+  var checkSportWords = false;
+  for (i = 0; i < sportWords.length; i++) {
+    if (stopWordsMobile.search(sportWords[i]) > -1) {
+      console.log("Native Network");
+      checkSportWords = true;
+      break;
+    } else if (stopWordsMobile.search(sportWords[i]) == -1) {
+      checkSportWords = false;
+    }
+  }
+
+  if (checkSportWords == false) {
+    function addNativeAdStyle2(tag, csText) {
+      styleForNativeAd = document.createElement("style");
+      head = document.head || document.getElementsByTagName("head")[0];
+      style = document.createElement("style");
+      head.appendChild(style);
+      var styleForNativeAd = `${tag}{${csText}}`;
+      style.type = "text/css";
+      if (style.styleSheet) {
+        style.styleSheet.cssText = styleForNativeAd;
+      } else {
+        style.appendChild(document.createTextNode(styleForNativeAd));
+      }
+    }
+
+    // initNativeScrollForEurope();
+    // const contentNew = document.querySelectorAll(".detail-content p");
+
+    let rand = Math.round(Math.random() * 100);
+
+    if (rand >= 0 && rand <= 80) {
+      if (contentNew.length > 1) {
+        const native_scroll = document.createElement("div");
+        native_scroll.id = "a1";
+        contentNew[1].parentNode.insertBefore(
+          native_scroll,
+          contentNew[1].nextSibling
+        );
+
+        window.yaContextCb.push(() => {
+          Ya.adfoxCode.create({
+            ownerId: 389950,
+            containerId: "a1",
+            params: {
+              p1: "csrmp",
+              p2: "hiya",
+            },
+          });
+        });
+      }
+    } else if (rand > 80 && rand <= 98) {
+      const native_1 = document.createElement("div");
+      native_1.id = "native_net";
+
+      contentNew[2].parentNode.insertBefore(
+        native_1,
+        contentNew[2].nextSibling
+      );
+
+      window.yaContextCb.push(() => {
+        Ya.adfoxCode.create({
+          ownerId: 389950,
+          containerId: "native_net",
+          params: {
+            p1: "csrmo",
+            p2: "hixz",
+          },
+          onRender: () => {
+            addNativeAdStyle2(
+              "#native_net",
+              "max-width: max-content !important; margin: 15px auto !important"
+            );
+
+            addNativeAdStyle2(
+              "#native_net:has(style)",
+              "display: block !important; width: 100% !important; margin-bottom: 15px;"
+            );
+
+            addNativeAdStyle(
+              "#native_network_ad_1 > .nnl-video > .nnl-video__top-advertising > img, #native_network_ad_1 > .nnl-video > .nnl-video__reload > img",
+              "object-fit: contain !important"
+            );
+          },
+        });
+      });
+    } else {
+      const native_video = document.createElement("div");
+      native_video.id = "adfox_170832305442496691";
+
+      contentNew[1].parentNode.insertBefore(
+        native_video,
+        contentNew[1].nextSibling
+      );
+
+      window.yaContextCb.push(() => {
+        Ya.adfoxCode.create({
+          ownerId: 389950,
+          containerId: "adfox_170832305442496691",
+          params: {
+            p1: "csrmq",
+            p2: "hixy",
+          },
+          onRender: () => {
+            addNativeAdStyle(
+              "#adfox_170832305442496691:has(style) > inpage-container",
+              "height: auto !important;"
+            );
+
+            addNativeAdStyle(
+              "#adfox_170832305442496691:has(style)",
+              "display: block !important; width: 100% !important; margin: 15px auto !important;"
+            );
+
+            addNativeAdStyle(
+              "#adfox_170832305442496691:has(style) #logo_options",
+              "top: 0 !important;"
+            );
+          },
+        });
+      });
+    }
+  }
+}
+
+styleForNativeScroll = document.createElement("style");
+head = document.head || document.getElementsByTagName("head")[0];
+style = document.createElement("style");
+head.appendChild(style);
+var styleForNativeScroll =
+  "#native_network_interscroller {position: relative; z-index: 999;}  .nativeAdStyle {display:flex; justify-content:center; margin-bottom: 10px;}";
+style.type = "text/css";
+if (style.styleSheet) {
+  style.styleSheet.cssText = styleForNativeScroll;
+} else {
+  style.appendChild(document.createTextNode(styleForNativeScroll));
+}
+
+// if (
+//   window.location.href ==
+//   "https://kun.uz/ru/news/2024/04/22/tashkentskiye-parki-abdully-kadyri-i-dustlik-budut-rekonstruirovany-kak-oni-izmenyatsya"
+// ) {
+//   window.caramelPreroll = {
+//     prerollURL:
+//       "https://yandex.ru/ads/adfox/389950/getCode?p1=csrmr&p2=hiyh&puid1=&puid2=",
+//     skip_time: 7,
+//     midroll: false,
+//     midrollURL:
+//       "https://yandex.ru/ads/adfox/389950/getCode?p1=dakcf&p2=hiyh&puid1=&puid2=",
+//     mid_time: 50,
+//     mid_skip_time: 7,
+//   };
+
+//   var caramel_preroll = document.createElement("script");
+//   caramel_preroll.type = "text/javascript";
+//   caramel_preroll.src =
+//     "https://ads.nativenetwork.uz/preroll/dist/bundle.js" +
+//     "?ts=" +
+//     new Date().getTime();
+//   document.getElementsByTagName("body")[0].appendChild(caramel_preroll);
+// }

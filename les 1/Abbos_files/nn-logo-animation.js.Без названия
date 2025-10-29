@@ -1,0 +1,807 @@
+class LogoAnimation extends HTMLElement {
+  constructor() {
+    super();
+
+    const shadow = this.attachShadow({ mode: "open" });
+    const noHover = this.getAttribute("no-hover") === null ? true : false;
+
+    const container = document.createElement("div");
+    container.classList.add("nn-logo-right");
+    shadow.appendChild(container);
+
+    const logo = document.createElement("nn-simple-logo");
+    logo.setAttribute("scale", "0.1");
+    logo.setAttribute("origin", "unset");
+    logo.style.width = "0";
+    logo.style.marginRight = "15px";
+    container.appendChild(logo);
+
+    const img = document.createElement("img");
+    img.src = "https://ads.nativenetwork.uz/asset3.svg";
+    img.width = 90;
+    container.appendChild(img);
+
+    shadow.appendChild(container);
+
+    const style = document.createElement("style");
+    style.textContent = `
+              .nn-logo-right{
+                  max-width: 300px;
+                  height: 20px;
+                  background-color: white;
+                  display: flex;
+                  justify-content: flex-end;
+                  align-items: center;
+                  column-gap: 10px;
+                  overflow: hidden;
+              }
+              .nn-logo-container,.nn-eyes-container{
+                  display: flex;
+                  gap: 5px;
+                  animation-delay: 0.5s;
+                  height: 100%;
+              }
+              .nn-eye{
+                  position: relative;
+                  border-radius: 35%;
+                  width: 13px;
+                  height: 13px;
+                  border: 1px solid #ff00ff;
+                  margin-top: 8%;
+                  background-color: white;
+              }
+              .nn-eye-trajectory{
+                  transform: translate(4.5px,5px);
+                  position: relative;
+                  z-index: 3;
+              }
+              .nn-eye-bib{
+                  width: 3px;
+                  height: 3px;
+                  background-color: black;
+                  border-radius: 50%;
+                  position: relative;
+          
+              }
+              .nn-eye-bib::before{
+                  content: "";
+                  width: 110%;
+                  height: 110%; 
+                  background-color: white;
+                  border-radius: 30%;
+                  position: absolute;
+                  top: -118%;
+                  left: -10%;
+                  animation: nn-eye-blink 10s linear ;
+              }
+              
+              /* animation classes */
+              .nn-slide-bottom-left {
+                  -webkit-animation: nn-slide-bottom-left 10s linear ;
+                          animation: nn-slide-bottom-left 10s linear  ;
+                          animation-fill-mode: forwards;
+                          z-index: 2;
+                          animation-iteration-count: infinite;
+              }
+              
+              .nn-slide-bottom-right {
+                  -webkit-animation: nn-slide-bottom-lerightt 10s linear;
+                          animation: nn-slide-bottom-right 10s linear;
+                          animation-fill-mode: forwards;
+                          z-index: 1;
+                          animation-iteration-count: infinite;
+              }
+              .nn-slide-bottom-trajectory-left{
+                  -webkit-animation:nn-slide-bottom-trajectory-left 10s linear both;
+                          animation:nn-slide-bottom-trajectory-left 10s linear both;
+                          animation-fill-mode: forwards;
+                          animation-iteration-count: infinite;
+  
+              }
+              .nn-slide-bottom-trajectory-right{
+                  -webkit-animation:nn-slide-bottom-trajectory-right 10s linear both;
+                          animation:nn-slide-bottom-trajectory-right 10s linear both;
+                          animation-fill-mode: forwards;
+                          animation-iteration-count: infinite;
+  
+              }
+              .nn-ad-by-text-animation{
+                  -webkit-animation:nn-add-by-text-animation 10s linear both;
+                          animation:nn-add-by-text-animation 10s linear both;
+                          animation-fill-mode: forwards;
+                          animation-iteration-count: infinite;
+  
+              }
+  
+              .nn-main-text-animation{
+                  -webkit-animation:nn-main-animation 10s linear both;
+                          animation:nn-main-text-animation 10s linear both;
+                          animation-fill-mode: forwards;
+                          animation-iteration-count: infinite;
+  
+              }
+              /* keyframes */
+  
+  
+  
+              @keyframes nn-slide-bottom-left {
+                  0% {
+                      opacity: 0;
+                      -webkit-transform: translate(0,-100%) rotate(0);
+                              transform: translate(0,-100%) rotate(0);
+                  }
+                  4%,4.8% {
+                      opacity: 1;
+                      -webkit-transform: translate(0,0%)  rotate(0);
+                              transform: translateY(0) rotate(0);
+                  }
+                  8%{
+                      -webkit-transform: translate(0,2px) rotate(0);
+                      transform: translate(0,2px)  rotate(0);
+                  }
+                  12.8%,22.4%{
+                      -webkit-transform: translate(0,-2px) rotate(10deg);
+                      transform: translate(0,-2px)  rotate(10deg);
+                  }
+                  
+                  25.6%{
+                      -webkit-transform: translate(0,2px) rotate(10deg);
+                      transform: translate(0,2px)  rotate(10deg);
+                  }
+                  30.4%{
+                      -webkit-transform: translate(0,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  }
+                  34.4%,36%{
+                      -webkit-transform: translate(0,-2px) rotate(-10deg);
+                      transform: translate(0,-2px)  rotate(-10deg);
+                  }
+                  40.8%,48%{
+                      -webkit-transform: translate(0,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  }
+                  49.6%,50.4%{
+                      -webkit-transform: translate(7px,0px) rotate(0);
+                      transform: translate(7px,0px)  rotate(0);
+                  }
+                  52%,60%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  }
+                  60.8%,62.4%{
+                      -webkit-transform: translate(-4px,0px) rotate(0);
+                      transform: translate(-4px,0px)  rotate(0);
+                  }
+                  64%,69.6%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  }        
+                  70.4%,76%{
+                      -webkit-transform: translate(17px,0px) rotate(0);
+                      transform: translate(17px,0px)  rotate(0);
+                  }
+                  76.8%,80%,100%{
+                      -webkit-transform: translate(17px,0px) rotate(10deg);
+                      transform: translate(17px,0px)  rotate(10deg);
+                  }
+              }
+  
+              @keyframes nn-add-by-text-animation{
+                  0%,46.4% {
+                      -webkit-transform: translate(0,0) rotate(0);
+                              transform: translate(0,0) rotate(0);
+                  }
+                  
+                  48%{
+                      -webkit-transform: translate(-4px,0px) rotate(0);
+                      transform: translate(-4px,0px)  rotate(0);
+                  }
+                  
+                  48.8%{
+                      -webkit-transform: translate(8px,0px) rotate(0);
+                      transform: translate(8px,0px)  rotate(0);
+                  }
+                  50.4%,68%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  } 
+                  68.8%{
+                      -webkit-transform: translate(-4px,0px) rotate(0);
+                      transform: translate(-4px,0px)  rotate(0);
+                  }    
+                  69.6%{
+                      -webkit-transform: translate(8px,0px) rotate(0);
+                      transform: translate(8px,0px)  rotate(0);
+                  } 
+                  70.4%,73.6%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  }   
+                  74.4%,75.2%{
+                      -webkit-transform: translate(23px,0px) rotate(0);
+                      transform: translate(23px,0px)  rotate(0);
+                  }  
+                  74.4%,80%,100%{
+                      -webkit-transform: translate(15px,0px) rotate(0);
+                      transform: translate(15px,0px)  rotate(0);
+                  } 
+              }
+  
+              @keyframes nn-main-text-animation{
+                  0%,57.6% {
+                      -webkit-transform: translate(0,0) rotate(0);
+                              transform: translate(0,0) rotate(0);
+                  }
+                  
+                  58.4%{
+                      -webkit-transform: translate(4px,0px) rotate(0);
+                      transform: translate(4px,0px)  rotate(0);
+                  }
+                  
+                  59.2%{
+                      -webkit-transform: translate(-8px,0px) rotate(0);
+                      transform: translate(-8px,0px)  rotate(0);
+                  }
+                  64%,68%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  }    
+                  68.8%{
+                      -webkit-transform: translate(4px,0px) rotate(0);
+                      transform: translate(4px,0px)  rotate(0);
+                  }    
+                  69.6%{
+                      -webkit-transform: translate(-8px,0px) rotate(0);
+                      transform: translate(-8px,0px)  rotate(0);
+                  } 
+                  70.4%,80%,100%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  } 
+              
+              }
+  
+              @keyframes nn-slide-bottom-right {
+                  0% {
+                      opacity: 0;
+                      -webkit-22transform: translate(0,-100%) rotate(0);
+                              transform: translate(0,-100%) rotate(0);
+                  }
+                  4%,4.8% {
+                      opacity: 1;
+                      -webkit-transform: translate(0,0%)  rotate(0);
+                              transform: translateY(0) rotate(0);
+                  }
+                  8%{
+                      -webkit-transform: translate(0,2px) rotate(0);
+                      transform: translate(0,2px)  rotate(0);
+                  }
+                  12.8%,22.4%{
+                      -webkit-transform: translate(0,-2px) rotate(10deg);
+                      transform: translate(0,-2px)  rotate(10deg);
+                  }
+                  
+                  25.6%{
+                      -webkit-transform: translate(0,2px) rotate(10deg);
+                      transform: translate(0,2px)  rotate(10deg);
+                  }
+                  30.4%{
+                      -webkit-transform: translate(0,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  }
+                  34.4%,36%{
+                      -webkit-transform: translate(0,-2px) rotate(-10deg);
+                      transform: translate(0,-2px)  rotate(-10deg);
+                  }
+                  40.8%,49.6%{
+                      -webkit-transform: translate(0,0px) rotate(0);
+                      transform: translate(0,0px)  rotate(0);
+                  }
+                  50.4%,52%{
+                      -webkit-transform: translate(4px,0px) rotate(0);
+                      transform: translate(4px,0px)  rotate(0);
+                  }
+                  54.4%,58.4%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  }
+                  60%,60.8%{
+                      -webkit-transform: translate(-7px,0px) rotate(0);
+                      transform: translate(-7px,0px)  rotate(0);
+                  }
+                  64%,69.6%{
+                      -webkit-transform: translate(0px,0px) rotate(0);
+                      transform: translate(0px,0px)  rotate(0);
+                  }
+                  70.4%,76%{
+                      -webkit-transform: translate(-3px,0px) rotate(0);
+                      transform: translate(-3px,0px)  rotate(0);
+                  }
+                  76.8%,80%,100%{
+                      -webkit-transform: translate(-3px,0px) rotate(10deg);
+                      transform: translate(-3px,0px)  rotate(10deg);
+                  }
+              }
+              @keyframes nn-slide-bottom-trajectory-left {
+                  0% {
+                      opacity: 0;
+                              transform: translate(4.5px,5px);
+                  }
+                  4.8%,5.6% {
+                      opacity: 1;
+                      transform: translate(9px,6px);
+                  }
+                  12.8%,22.4%{
+                      transform: translate(9px,6px);
+                  }
+                  25.6%,29.6%{
+                      transform: translate(5px,5px);
+                  }
+                  30.4%,38.4%{
+                      transform: translate(2px,5px);
+                  }
+                  40.8%,48%{
+                      transform: translate(5px,5px);
+                  }
+                  49.6%,50.4%{
+                      transform: translate(3px,5px);
+                  }
+                  51.8%,52.6%{
+                      transform: translate(5px,5px);
+                  }
+                  56%,60%{
+                      transform: translate(8px,5px);
+                  }
+                  61.6%,76%{
+                      transform: translate(5px,5px);
+                  }
+                  77.6%,80%,100%{
+                      transform: translate(9px,8px);
+                  }
+              }  
+              @keyframes nn-slide-bottom-trajectory-right {
+                  0% {
+                      opacity: 0;
+                              transform: translate(4.5px,5px);
+                  }
+                  4.8%,5.6% {
+                      opacity: 1;
+                      transform: translate(9px,6px);
+                  }
+                  12.8%,22.4%{
+                      transform: translate(9px,6px);
+                  }
+                  26.4%,29.6%{
+                      transform: translate(5px,5px);
+                  }
+                  30.4%,38.4%{
+                      transform: translate(2px,5px);
+                  }
+                  40.8%,48%{
+                      transform: translate(5px,5px);
+                  }
+                  49.6%,50.4%{
+                      transform: translate(10px,5px);
+                  }
+                  51.2%,52.8%{
+                      transform: translate(5px,5px);
+                  }
+                  56%,60%{
+                      transform: translate(8px,5px);
+                  }
+                  61.6%,76%{
+                      transform: translate(5px,5px);
+                  }
+                  77.6%,80%,100%{
+                      transform: translate(9px,8px);
+                  }
+              }  
+  
+              @keyframes nn-eye-blink {
+                  0%{top: -3px;}
+                  0.8%{top: -2px; }
+                  1.6%{top: -0.7px;}
+                  2.4%,3.2%{top: -4px;}
+  
+                  4%{top: -3px;}
+                  4.8%{top: -2px; }
+                  5.6%{top: -0.7px;}
+                  6.4%,8%{top: -4px;}
+  
+                  8.8%{top: -3px;}
+                  9.6%{top: -2px; }
+                  10.4%{top: -0.7px;}
+                  11.2%,16%{top: -4px;}
+                  
+                  28%{top: -3px;}
+                  28.8%{top: -2px; }
+                  29.6%{top: -0.7px;}
+                  30.4%,32%{top: -4px;}
+  
+                  32.8%{top: -3px;}
+                  33.6%{top: -2px; }
+                  34.4%{top: -0.7px;}
+                  35.2%,48%{top: -4px;}
+  
+                  48.8%{top: -3px;}
+                  49.6%{top: -2px; }
+                  50.4%{top: -0.7px;}
+                  51.2%{top: -4px;}
+  
+  
+                  52%{top: -3px;}
+                  52.8%{top: -2px; }
+                  53.6%{top: -0.7px;}
+                  54.4%,56%{top: -4px;}
+  
+                  56.8%{top: -3px;}
+                  57.6%{top: -2px; }
+                  58.4%{top: -0.7px;}
+                  59.2%{top: -4px;}
+  
+                  60%{top: -3px;}
+                  60.8%{top: -2px; }
+                  61.6%{top: -0.7px;}
+                  62.4%,67.2%{top: -4px;}
+  
+  
+  
+                  68%{top: -3px;}
+                  68.8%{top: -2px; }
+                  69.6%{top: -0.7px;}
+                  70.4%{top: -4px;}
+  
+  
+                  71.2%{top: -3px;}
+                  72%{top: -2px; }
+                  72.8%{top: -0.7px;}
+                  73.6%,76.8%{top: -4px;}
+  
+                  77.6%{top: -3px;}
+                  78.4%{top: -2px; }
+                  79.2%{top: -0.7px;}
+                  80%{top: -4px;}
+              } `;
+    shadow.appendChild(style);
+  }
+}
+
+class NnSimpleLogoAnimation extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: "open" });
+
+    this.styleElement = document.createElement("style");
+    this.shadowRoot.appendChild(this.styleElement);
+
+    const wrapper = document.createElement("div");
+    wrapper.classList.add("nn-logo");
+    wrapper.innerHTML = `
+              <div class="stroke">
+                  <div class="path-circle">
+                      <svg width="6" height="6" class="eye" xmlns="http://www.w3.org/2000/svg">
+                          <circle cx="3" cy="3" r="3" fill="black" />
+                      </svg>
+                  </div>
+              </div>
+          `;
+    this.shadowRoot.appendChild(wrapper);
+
+    this.styleElement.textContent = `
+              .nn-logo {
+                 transform: scale(1); /* Default scale value */
+                 max-width:144px;
+                 max-height:144px;
+                  transform-origin: top left;
+  
+              }
+              .nn-logo .stroke {
+                  position: relative;
+                  border-radius: 41.7136px;
+                  width: 144px;
+                  height: 144px;
+                  border: 14.261px solid #ff00ff;
+                  -webkit-animation: rotate-center 4s ease-in-out both;
+                  animation: rotate-center 4s ease-in-out both;
+                  animation-iteration-count: infinite;
+                  box-sizing:border-box;
+              }
+              .nn-logo .path-circle {
+                  position: absolute;
+                  inset: -1px;
+                  border-radius: 50%;
+                  transform: rotate(-40deg);
+                  -webkit-animation: rotate-scale-up 4s linear both;
+                  animation: rotate-scale-up 4s linear both;
+                  animation-iteration-count: infinite;
+              }
+              .nn-logo .eye {
+                  width: 36.9006px;
+                  height: 36.9006px;
+                  position: absolute;
+                  left: 50%;
+                  bottom: 1px;
+                  transform: translate(-50%, 0) scale(1);
+                  transform-origin: center;
+                  background-color: black;
+                  border-radius: 50%;
+                  will-change: transform;
+              }
+              @keyframes rotate-center {
+                  0% {
+                      transform: rotate(10deg);
+                  }
+                  50%,100% {
+                      transform: rotate(730deg);
+                  }
+              }
+              @keyframes rotate-scale-up {
+                  0% {
+                      transform: scale(1) rotate(10deg);
+                  }
+                  25% {
+                      transform: scale(1.15) rotate(190deg);
+                  }
+                  50% {
+                      transform: scale(1) rotate(320deg);
+                  }
+                  60% {
+                      transform: scale(1) rotate(390deg);
+                  }
+                  70% {
+                      transform: scale(1) rotate(340deg);
+                  }
+                  80% {
+                      transform: scale(1) rotate(300deg);
+                  }
+                  100% {
+                      transform: scale(1) rotate(370deg);
+                  }
+              }
+          `;
+  }
+
+  connectedCallback() {
+    if (this.styleElement) {
+      const scale = this.getAttribute("scale") || 1;
+      const origin = this.getAttribute("origin") || "top left";
+      const color = this.getAttribute("color") || "black";
+
+      this.styleElement.textContent += `
+                  .nn-logo {
+                      transform: scale(${scale});
+                      transform-origin:${origin}
+                  }
+                  .nn-logo .eye{
+                      background:${color}
+                  }
+              `;
+    } else {
+      console.error("styleElement is undefined");
+    }
+  }
+}
+
+class NnBottomline extends HTMLElement {
+  constructor() {
+    super();
+
+    const shadow = this.attachShadow({ mode: "open" });
+    const noHover = this.getAttribute("no-hover") === null ? true : false;
+
+    const container = document.createElement("div");
+    container.classList.add(
+      "nn-bottomline-container",
+      noHover
+        ? "nn-bottmline-container-entrance-animation"
+        : "nn-bottmline-container-entrance-animation-backwords"
+    );
+
+    const logo = document.createElement("nn-simple-logo");
+    logo.setAttribute("scale", "0.1");
+    logo.setAttribute("origin", "unset");
+    logo.style.width = "0";
+    logo.style.marginRight = "15px";
+    container.appendChild(logo);
+
+    const img = document.createElement("img");
+    img.src = "https://ads.nativenetwork.uz/asset3.svg";
+    img.width = 90;
+    container.appendChild(img);
+
+    shadow.appendChild(container);
+
+    const style = document.createElement("style");
+    style.textContent = `
+  
+              .nn-bottomline-container {
+                  display: flex;
+                  gap: 10px;
+                  width: max-content;
+                  height: 20px; 
+                  position: absolute;
+                  padding: 0 10px;
+                  bottom: 0;
+                  right: 0;
+                  background-color: rgb(255 255 255 / 80%); 
+                  align-items: center;
+                  justify-content: flex-end;
+                  border-top-left-radius: 5px; 
+                  cursor: pointer;
+                  transform: translateX(75%);
+                  transition: transform 0.5s linear;
+              }
+              .nn-bottmline-container-entrance-animation{
+                  animation: slideIn 3s ease-out forwards;
+                  pointer-events: none;
+              }
+              .nn-bottmline-container-entrance-animation-backwords{
+                     transform: translateX(0%);
+               }
+  
+              @keyframes slideIn {
+                  0% {
+                      transform: translateX(75%);
+                  }
+                  30%, 60% {
+                      transform: translateX(0%);
+                  }
+                  100% {
+                      transform: translateX(75%);
+                  }
+              }
+              .nn-bottomline-container-hover-active:hover {
+                  transform: translateX(0%);
+              }
+          `;
+    shadow.appendChild(style);
+  }
+
+  connectedCallback() {
+    const container = this.shadowRoot.querySelector(".nn-bottomline-container");
+    const noHover = this.getAttribute("no-hover") === null ? true : false;
+    container.addEventListener("animationend", () => {
+      if (noHover) {
+        container.style.pointerEvents = "auto";
+        container.classList.remove("nn-bottmline-container-entrance-animation");
+        container.classList.add("nn-bottomline-container-hover-active");
+      }
+    });
+  }
+}
+
+class NnLogoAnimationPreroll extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: "open" });
+  }
+
+  connectedCallback() {
+    this.render();
+  }
+
+  render() {
+    const scale = this.getAttribute("scale") || 1;
+    const originalHeight = 96;
+    const scaledHeight = originalHeight * scale;
+    const styles = `
+              .nn-logo-animation-video-format {
+                  display: flex;
+                  gap: 22px; 
+                  align-items: flex-end;
+                  transform:scale(${scale});
+                  transform-origin:top left;
+   
+              }
+              .video-logo-main-text-image {
+                  margin-bottom: 11px; /* Rounded to simplify */
+              }
+             
+          `;
+
+    const template = `
+              <div class="nn-logo-animation-video-format">
+                  <nn-simple-logo color="white"></nn-simple-logo>
+                  <img src="https://ads.nativenetwork.uz/logo-images/logo-text-white.svg"
+                       class="video-logo-main-text-image" 
+                       width="345" height="96" alt="Logo"> <!-- Rounded to simplify -->
+              </div>
+          `;
+
+    this.shadowRoot.innerHTML = ` 
+              <style>${styles}</style>
+              ${template}
+          `;
+  }
+}
+
+class NNWebsiteLogo extends HTMLElement {
+  constructor() {
+    super();
+    this.attachShadow({ mode: "open" });
+
+    // Create the wrapper for the logo
+    const container = document.createElement("div");
+    container.classList.add("nn-main-logo-container");
+
+    // Add the logo image
+    const logoImage = document.createElement("img");
+    logoImage.src = "https://ads.nativenetwork.uz/logo-images/nn-logo-text.svg";
+    logoImage.classList.add("nn-main-logo_image");
+    logoImage.setAttribute("width", "148");
+    logoImage.setAttribute("alt", "nn-main-logo");
+
+    // Create the animated parts for desktop and mobile
+    const animatedPart = document.createElement("div");
+    animatedPart.classList.add("nn-main-logo-animated-part");
+    animatedPart.innerHTML = `<nn-simple-logo scale="0.285" origin="top right"></nn-simple-logo>`;
+
+    const animatedPartMobile = document.createElement("div");
+    animatedPartMobile.classList.add("nn-main-logo-animated-part-mobile");
+    animatedPartMobile.innerHTML = `<nn-simple-logo scale="0.2" origin="top right"></nn-simple-logo>`;
+
+    // Append everything to the shadow DOM
+    container.appendChild(logoImage);
+    container.appendChild(animatedPart);
+    container.appendChild(animatedPartMobile);
+    this.shadowRoot.appendChild(container);
+
+    // Attach the CSS to the shadow DOM
+    const style = document.createElement("style");
+    style.textContent = `
+              .nn-main-logo-container {
+                  position: relative;
+                  width: 159px;
+              }
+  
+              .nn-main-logo-animated-part {
+                  position: absolute;
+                  top: -24px;
+                  right: 3px;
+                  display: block;
+              }
+  
+              .nn-main-logo-animated-part-mobile {
+                  display: none;
+              }
+  
+              @media screen and (max-width: 1024px) {
+                  .nn-main-logo-animated-part {
+                      display: none;
+                  }
+                  .nn-main-logo-animated-part-mobile {
+                      display: block;
+                      position: absolute;
+                      top: -17px;
+                      right: 2px;
+                  }
+                  .nn-main-logo-container {
+                      width: 113px;
+                  }
+                  .nn-main-logo_image {
+                      width: 105px;
+                  }
+              }
+          `;
+    this.shadowRoot.appendChild(style);
+  }
+}
+
+// Define the custom element if it hasn't already been defined
+if (!customElements.get("nn-website-logo")) {
+  customElements.define("nn-website-logo", NNWebsiteLogo);
+}
+
+if (!customElements.get("nn-logo-animation-preroll")) {
+  customElements.define("nn-logo-animation-preroll", NnLogoAnimationPreroll);
+}
+
+if (!customElements.get("nn-simple-logo")) {
+  customElements.define("nn-simple-logo", NnSimpleLogoAnimation);
+}
+if (!customElements.get("nn-logo-animation")) {
+  customElements.define("nn-logo-animation", LogoAnimation);
+}
+if (!customElements.get("nn-logo-animation-bottomline")) {
+  customElements.define("nn-logo-animation-bottomline", NnBottomline);
+}

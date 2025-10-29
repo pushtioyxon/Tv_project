@@ -1,0 +1,33 @@
+*{margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+.my-box{margin-top: 50px;
+    width: 400px;
+    height: 800px;
+    margin-left: 50px;
+   border: 1px solid rgb(227, 0, 121) ;
+background-color:rgb(255, 128, 196) ;
+
+}
+.img{ padding: 50px;
+    width: 300px;
+    margin: auto;
+    border-radius: 30%;
+}
+.title{padding-left: 100px;
+color: deeppink;
+}
+.name{padding-left: 100px;
+    color: pink;
+    margin-bottom: 10px;
+}
+.text{padding: 10px;
+text-align: justify;}
+.link{text-decoration: none;
+color: deeppink;}
+.bb{margin-left: 100px;
+;
+border-color: deeppink;
+border-radius: 5px;}

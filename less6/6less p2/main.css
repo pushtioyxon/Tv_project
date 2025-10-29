@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.mybox {
+  border: 2px solid navy;
+  height: 600px;
+  width: 300px;
+  margin-left: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.img {
+  height: 200px;
+  width: 300px;
+  padding: 10px;
+}
+.bb {
+  margin-left: 40px;
+  margin-bottom: 10px;
+}
+.title {
+  padding-left: 10px;
+  font-size: 20px;
+}
+.text {
+  text-align: justify;
+  padding: 10px;
+}
+.bb {
+  color: blue;
+  background-color: cornflowerblue;
+}
+.odamcha {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  padding-left: 10px;
+}
+
+.mybox-1 {
+  border: 2px solid navy;
+  height: 600px;
+  width: 300px;
+  margin-left: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.img-1 {
+  height: 200px;
+  width: 300px;
+  padding: 10px;
+  border-radius: 10%;
+}
+
+.bb-1 {
+  margin-left: 40px;
+  margin-bottom: 10px;
+}
+
+.title-1 {
+  padding-left: 10px;
+  font-size: 20px;
+}
+
+.text-1 {
+  text-align: justify;
+  padding: 10px;
+}
+
+.bb-1 {
+  background-color: gold;
+  color: aliceblue;
+  width: 50px;
+  height: 30px;
+}
+
+.odamcha-1 {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  padding-left: 10px;
+}
+
+.mybox-2 {
+  border: 2px solid navy;
+  height: 600px;
+  width: 300px;
+  margin-left: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.img-2 {
+  height: 200px;
+  width: 300px;
+  padding: 10px;
+  border-radius: 10%;
+}
+
+.bb-2 {
+  margin-left: 40px;
+  padding: 10px;
+  margin-bottom: 10px;
+  width: 400px;
+  height: 20px;
+}
+
+.title-2 {
+  padding-left: 10px;
+  font-size: 20px;
+}
+
+.text-2 {
+  text-align: justify;
+  padding: 10px;
+}
+
+.bb-2 {
+  background-color: red;
+  color: aliceblue;
+  width: 200px;
+  height: 30px;
+}
+
+.odamcha-2 {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  padding-left: 10px;
+}

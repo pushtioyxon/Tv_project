@@ -1,0 +1,60 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+.mybox{ border: 10px solid rgb(164, 164, 247);
+         width: 300px;
+        height: 500px;
+    margin-left: 50px;
+margin-top: 50px;
+ background-color: rgb(152, 216, 255);}
+
+        .img{padding-left: 50px;
+            padding-top: 20px;
+         height: 200px; 
+       }
+
+ .title{ margin-top: 30px;
+    padding-left: 20px;}
+
+
+        .img-2{width: 160px;
+            margin-top: 10px;
+        padding-left: 50px;}
+.narx{padding-left: 50px;}
+.bb{margin-left: 70px;
+margin-top: 8px;
+width: 120px;
+height:20px ;
+border-radius: 20px;
+border-color: deepskyblue;}
+
+.link{text-decoration: none ;
+color:  lightskyblue; }
+
+
+
+.mybox-1{ margin-left: 50px;
+    margin-top: 30px;
+    border: 10px solid black;
+width: 300px;
+height: 500px;}
+.img-3
+{width: 281px;
+height: 200px;
+border-end-end-radius: 10px;
+border-bottom-left-radius:10px ;
+
+}
+
+.title-2{margin-top: 5x;
+padding: 20px;
+}
+.text-2{color:grey;
+   padding-left: 20px;}
+   .text-3{ text-align: justify;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.bb-2{margin-left: 70px;}

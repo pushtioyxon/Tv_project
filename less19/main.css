@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nav {
+  margin-bottom: 20px;
+  width: 100%;
+}
+.nav .nav-con {
+  padding: 10px;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+}
+.nav .nav-con h1 {
+  font-weight: 600;
+  font-size: 30px;
+  text-transform: uppercase;
+}
+.nav .nav-con .nav-btns {
+  display: flex;
+  gap: 12px;
+}
+.nav .nav-con .nav-btns button {
+  width: 103px;
+  height: 37px;
+  background-color: #f4f7fb;
+  border: none;
+}
+@media (max-width: 500px) {
+  .nav .nav-con {
+    flex-direction: column;
+  }
+  .nav .nav-con h1 {
+    margin-bottom: 10px;
+  }
+  .nav .nav-con .nav-btns {
+    margin: 0 55px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}
+
+.sec-1 {
+  width: 100%;
+}
+.sec-1 .sec1-con {
+  max-width: 1200px;
+  margin: auto;
+}
+.sec-1 .sec1-con .sec1-bxs {
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx {
+  width: 255px;
+  height: 450px;
+  border: 1px solid #EAEBED;
+  border-radius: 12px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .top {
+  width: 100%;
+  background: url(./Group\ 1867.svg);
+  background-repeat: no-repeat;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .top .bx-top {
+  width: 255px;
+  height: 220px;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .top .bx-top .top-name {
+  border: solid #ee685f;
+  background-color: #ee685f;
+  border-radius: 5px;
+  width: 41px;
+  height: 25px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .top .bx-top .top-name h1 {
+  font-weight: 400;
+  font-size: 12px;
+  color: white;
+  text-align: center;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom {
+  padding: 10px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom h1 {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-1 {
+  width: 195px;
+  height: 52px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-1 i {
+  color: #5d6c7b;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-1 .km {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 70px;
+  height: 18px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-1 .km h3 {
+  font-weight: 400;
+  font-size: 12px;
+  color: #5d6c7b;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx1 p {
+  font-family: Jost;
+  font-weight: 400;
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #5d6c7b;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx1 h1 {
+  font-family: Jost;
+  font-weight: 600;
+  font-size: 20px;
+  color: #282739;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 .bx {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  border: 2px solid #EAEBED;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 .bx .ri-shopping-bag-line {
+  color: #797deb;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 .bx .ri-shopping-basket-line {
+  color: #797deb;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 .bx .ri-heart-2-line {
+  color: #797deb;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx .bottom .bottom-bxs-2 .bx2 .bx .ri-heart-line {
+  color: #797deb;
+}
+.sec-1 .sec1-con .sec1-bxs .sec1-bx button {
+  width: 206px;
+  height: 37px;
+  background-color: #6f73ee;
+  color: white;
+  display: block;
+  margin: auto;
+  border: none;
+  border-radius: 10px;
+}
+.sec-1 .sec1-con button {
+  border-radius: 5px;
+  border: 1px solid #6f73ee;
+  font-weight: 400;
+  font-size: 16px;
+  margin: auto;
+  display: block;
+  background-color: #fff;
+  color: #6f73ee;
+  width: 200px;
+  height: 40px;
+}
+@media (max-width: 500px) {
+  .sec-1 .sec1-con .sec1-bxs {
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: center;
+  }
+}/*# sourceMappingURL=main.css.map */

@@ -1,0 +1,15 @@
+
+
+
+.text-1 { color: white;
+  
+  text-align: center; text-decoration-line: red;
+background-color: red;height: 50px;
+margin: 0;
+}
+    
+    
+.text{border: 3px solid red;
+  background-color: aliceblue;
+ text-align: left ;
+}

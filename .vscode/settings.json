@@ -1,0 +1,33 @@
+{
+//    🧘‍♂️ Плавная и утончённая каретка
+
+  "editor.cursorStyle": "line",
+  "editor.cursorBlinking": "expand",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.colorCustomizations": {
+    "editorCursor.foreground": "#e6e4e4"
+  },
+
+//   🪷 Минималистичный шрифт
+  "editor.fontFamily": "JetBrains Mono, Fira Code, monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 13.5,
+  "editor.lineHeight": 23,
+  "editor.letterSpacing": 0.5,
+
+  // 💨 Плавная прокрутка
+
+  "editor.smoothScrolling": true,
+  "editor.mouseWheelScrollSensitivity": 1,
+  "editor.fastScrollSensitivity": 4,
+  
+  
+    //  ставит скобки после функций
+  "editor.suggest.insertMode": "replace",
+  "editor.suggest.snippetsPreventQuickSuggestions": false,
+  "python.analysis.completeFunctionParens": true,
+  "typescript.suggest.completeFunctionCalls": true,
+  "javascript.suggest.completeFunctionCalls": true,
+  "liveServer.settings.port": 5501
+
+}

@@ -1,0 +1,27 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+.main{width: 55%;
+    height: 100px;
+    border-color: #fea1e4;
+    background-color:rgb(242, 173, 242);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   gap: 30px;
+    margin:auto;
+}
+.green{width: 17%;
+height: 78px;
+border: solid rgba(43, 137, 43, 0.705);
+background-color:greenyellow ;}
+
+.yellow{ width: 15%;
+height: 88px;
+border: solid red;
+background-color:yellow;}
+.parl{ width: 17%;
+height: 78px;
+border: solid orange;
+background-color: lightpink;}

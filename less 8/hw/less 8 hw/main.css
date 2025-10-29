@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.big-box {
+  width: 450px;
+  height: 350px;
+  border: 3px solid black;
+  border-radius: 10px;
+  margin: auto;
+  padding: 20px;
+}
+
+.first-box { width: 400px;
+    height: 120px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.lt-box {
+  width: 100px;
+  height: 100px;
+  border: 3px solid black;
+}
+.general-box {
+  width: 130px;
+  height: 100px;
+}
+.box-1 {
+  width: 120px;
+  height: 20px;
+  margin-bottom: 10px;
+  border: 3px solid black;
+  border-radius: 10px;
+}
+.box-2 {
+  width: 100px;
+  height: 20px;
+  border: 3px solid black;
+  border-radius: 10px;
+}
+
+.second-box {
+  width: 400px;
+  height: 150px;
+  border: 3px solid black;
+  border-radius: 10px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+
+
+.box{width: 90px;
+height: 100px;
+border: 3px solid black;
+border-radius: 10px;}

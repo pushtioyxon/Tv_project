@@ -1,0 +1,31 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+
+.my-box
+{margin-top: 50px;
+    height: 400px;
+width: 300px;
+border: 1px solid black;
+margin-left: 50px;
+background-color: coral;
+}
+
+.title{padding-left: 50px;
+padding-top: 30px;
+color: rgb(157, 52, 13);}
+.hr{ margin: 20px;
+    width: 150px;
+color: coral;}
+    .text{padding: 10px;
+    text-align: justify;
+    color: rgb(109, 46, 1);
+}
+.bb{margin-left: 100px;
+    width:80px ;
+    height:20px ;
+    border-radius: 5px;
+}
+.link{text-decoration: none;
+color: coral;}

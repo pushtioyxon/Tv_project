@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.big-box {
+  width: 550px;
+  height: 500px;
+  border: solid deeppink;
+  margin: 100px auto;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 5px;
+  align-items: center;
+}
+
+.box-1 {
+  width: 200px;
+  height: 90%;
+  border: solid deeppink;
+  border-radius: 15px;
+}
+.box-2 {
+  width: 250px;
+  height: 100px;
+  border: solid deeppink;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.box-3 {
+  width: 250px;
+  height: 100px;
+  border: solid deeppink;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.box-4 {
+  width: 250px;
+  height: 100px;
+  border: solid deeppink;
+  border-radius: 10px;
+}

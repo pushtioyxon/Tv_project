@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.body {
+  background-color: antiquewhite;
+}
+.my-box {
+  border: 1px solid rgb(219, 239, 239);
+  width: 300px;
+  height: 400px;
+  margin: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.my-img-1 {
+  width: 50%;
+  height: 50px;
+  margin: auto;
+  display: block;
+}
+
+.my-img {
+  width: 50%;
+  height: 200px;
+  margin: auto;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.boxcha {
+  width: 90%;
+
+  display: block;
+  margin-bottom: 15px;
+}
+
+.text {
+  margin-bottom: 10px;
+  margin-left: 40px;
+}
+.cost {
+  margin: 10px;
+  padding-left: 90px;
+}
+.btn {
+  margin: 10px;
+  display: inline;
+  margin-left: 60px;
+  height: 30px;
+  width: 150px;
+}
+
+.my-box-1 {
+  border: 1px solid rgb(219, 239, 239);
+  width: 300px;
+  height: 400px;
+  margin: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.my-img-1 {
+  width: 50%;
+  height: 50px;
+  margin: auto;
+  display: block;
+}
+
+.my-img-3 {
+  width: 50%;
+  height: 150px;
+  margin: auto;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.boxcha-1 {
+  width: 90%;
+
+  display: block;
+  margin-bottom: 15px;
+}
+
+.text-1 {
+  margin-bottom: 10px;
+  margin-left: 90px;
+}
+.cost-1 {
+  margin: 10px;
+  padding-left: 90px;
+}
+.btn-1 {
+  margin: 10px;
+  display: inline;
+  margin-left: 60px;
+  height: 30px;
+  width: 150px;
+}
+
+.my-box2 {
+  border: 1px solid rgb(219, 239, 239);
+  width: 300px;
+  height: 400px;
+  margin: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.my-img-1 {
+  width: 50%;
+  height: 50px;
+  margin: auto;
+  display: block;
+}
+
+.my-img-2 {
+  width: 50%;
+  height: 200px;
+  margin: auto;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.boxcha-2 {
+  width: 90%;
+
+  display: block;
+  margin-bottom: 15px;
+}
+
+.text-2 {
+  margin-bottom: 10px;
+  margin-left: 50px;
+}
+.cost-2 {
+  margin: 10px;
+  padding-left: 90px;
+}
+.btn-2 {
+  margin: 10px;
+  display: inline;
+  margin-left: 50px;
+  height: 30px;
+  width: 150px;
+}

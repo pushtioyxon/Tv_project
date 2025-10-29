@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.body {
+  background-color: bisque;
+}
+
+.txt {
+  margin-top: 20px;
+  text-align: center;
+  color: coral;
+  margin-bottom: 10px;
+}
+.titlejon {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.imgim {
+  width: 100px;
+  height: 50px;
+}
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.big-box {
+  display: flex;
+ 
+ justify-content: space-around;
+}
+
+.box-1 {
+  width: 450px;
+  height: 350px;
+  border: solid white;
+  border-radius: 15px;
+  background-color: white;
+  padding: 30px;
+}
+
+.img-1 {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+ margin-bottom: 15px;
+}
+
+.boxjon-1 {
+  display: flex;
+justify-content: space-around;
+margin-bottom: 20px;
+ 
+}
+.title-1 { font-size: larger;
+}
+.starcha-1 {
+  width: 20px;
+  height: 20px;
+}
+.number-1 {
+  font-size: 20px;
+}
+.boxjon-2 {
+  display: flex;
+  justify-content: space-between;
+}
+.btn-1{
+  border-radius: 10px;
+  color: black;
+  background-color: lightgrey;
+  width: 150px;
+  height: 20px;
+  border: none;
+}
+.price-1
+{color: coral;
+font-size: 30px;}
+
+
+.box-2{
+  width: 450px;
+  height: 350px;
+  border: solid white;
+  border-radius: 15px;
+  background-color: white;
+  padding: 30px;
+}
+
+.img-2 {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+ margin-bottom: 15px;
+}
+
+.boxjon-3 {
+  display: flex;
+justify-content: space-around;
+margin-bottom: 20px;
+ 
+}
+.title-2 {font-size: larger;
+}
+.starcha-2{
+  width: 20px;
+  height: 20px;
+}
+.number-2 {
+  font-size: 20px;
+}
+.boxjon-4 {
+  display: flex;
+  justify-content: space-between;
+}
+.btn-2{
+  border-radius: 10px;
+  color: black;
+  background-color: lightgrey;
+  width: 150px;
+  height: 20px;
+  border: none;
+}
+.price-2
+{color: coral;
+font-size: 30px;}
+.box-3 {
+  width: 450px;
+  height: 350px;
+  border: solid white;
+  border-radius: 15px;
+  background-color: white;
+  padding: 30px;
+}
+
+.img-3 {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+ margin-bottom: 15px;
+}
+
+.boxjon-5{
+  display: flex;
+justify-content: space-around;
+margin-bottom: 20px;
+ 
+}
+.title-3 {font-size: larger;
+}
+.starcha-3 {
+  width: 20px;
+  height: 20px;
+}
+.number-3{
+  font-size: 20px;
+}
+.boxjon-6 {
+  display: flex;
+  justify-content: space-between;
+}
+.btn-3{
+  border-radius: 10px;
+  color: black;
+  background-color: lightgrey;
+  width: 150px;
+  height: 20px;
+  border: none;
+}
+.price-3
+{color: coral;
+font-size: 30px;}

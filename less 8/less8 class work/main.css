@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: pinkjon;
+  src: url(Roboto\Savate.zip);
+}
+.nava {
+  width: 100%;
+  height: 80px;
+  border: solid;
+  display: flex;
+  gap: 20px;
+  background-color: rgba(0, 30, 54, 1);
+  justify-content: space-between;
+  align-items: center;
+}
+.img {
+  width: 180px;
+  height: 60px;
+  margin-left: 15px;
+}
+.ul {
+  display: flex;
+  list-style: none;
+  color: white;
+  gap: 5px;
+}
+li {
+  border-right: 1px solid #ddd;
+  padding-right: 5px;
+}
+.o {
+  border: none;
+}
+.btn-1 {
+  background-color: #31a8ffff;
+  color: white;
+  border-radius: 5px;
+  width: 150px;
+  height: 40px;
+  border: none;
+  font-size: 16px;
+}
+.btn-2{ font-size: 13px;
+border: none;
+border-radius: 5px;
+border: 2px solid #31a8ffff;
+background-color: transparent;
+color: white;
+width: 150px;
+height: 40px;}
